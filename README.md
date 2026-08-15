@@ -391,4 +391,4 @@ https://docker.mybacc.com/_/mysql
 
 ## Star History
 
-![dongyubin/DockerHub](https://api.star-history.com/svg?repos=dongyubin/DockerHub&type=Date)
+![dongyubin/DockerHub](https://star-history.dera.page/svg?repos=dongyubin/DockerHub&type=Date)
